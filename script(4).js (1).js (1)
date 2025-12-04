@@ -1,0 +1,42 @@
+// ==============================
+// 🌙 Fitur 1: Ubah Warna Tema
+// ==============================
+
+const toggleBtn = document.getElementById("toggleTheme");
+
+toggleBtn.addEventListener("click", function () {
+    document.body.classList.toggle("dark");
+    console.log("Tombol tema diklik");
+});
+
+
+// ==============================
+// 👋 Fitur 2: Sapaan Pengunjung
+// ==============================
+
+const sayHelloBtn = document.getElementById("sayHello");
+const greetText = document.getElementById("greeting");
+
+sayHelloBtn.addEventListener("click", function () {
+    let nama = prompt("Siapa nama Anda?");
+
+    console.log("Tombol sapa diklik");
+
+    if (nama) {
+        greetText.innerText = "Halo, " + nama + "! 👋";
+    } else {
+        greetText.innerText = "Halo, Pengunjung!";
+    }
+});
+
+
+// ==============================
+// 📝 Refleksi (Sebagai Komentar)
+// ==============================
+/*
+Refleksi Tugas JavaScript:
+Bagian yang paling sulit dipahami adalah cara menghubungkan event listener
+dengan manipulasi DOM, terutama saat menggunakan innerText dan toggle class.
+Namun setelah dicoba sedikit demi sedikit, akhirnya fitur berjalan dengan baik.
+Momen “WOW” muncul saat tombol berhasil mengubah tema dan sapaan tampil otomatis.
+*/
